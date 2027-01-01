@@ -11,7 +11,7 @@ public class faculty {
 }
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        System.out.println("Faculty name is shwetha");
+        System.out.println("Faculty name is Dr shwetha");
         sc.close();
     }
 }
